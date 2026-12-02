@@ -1,0 +1,126 @@
+{
+ "note": "Local proxy benchmark on Windows 11 + isolated GLM-5.3 subagents (identical prompts, only difference: skill/ present). Official scoring = DeepSeek Harness on platform hidden cases.",
+ "anomaly_and_unit_tests": {
+  "passed": 17,
+  "total": 17,
+  "all_pass": true,
+  "named_anomalies": [
+   "scan/no-text-layer A1",
+   "encrypted A2",
+   "two-column order A3",
+   "image exhibits A4",
+   "long doc chunking A5",
+   "non-Chinese quotes A6"
+  ],
+  "claim_checks": [
+   "V1 valid verified",
+   "V2 invented number rejected",
+   "V3 wrong-anchor corrected",
+   "V4 duplicate rejected",
+   "V5 acknowledged stays unverified",
+   "V6 knowledge dedup",
+   "V7 section mismatch rejected",
+   "V8 partial status honest",
+   "V9 verifier catches partial"
+  ],
+  "determinism_and_package": [
+   "R1 byte-identical rerun on BERT",
+   "P1 50 files/500KB/2MB/UTF-8"
+  ]
+ },
+ "free_baseline_vs_skill_outline": {
+  "note": "raw pymupdf dump can contain section titles as substrings but provides no ordered skeleton, no anchors, no cross-page stitching",
+  "gold_titles_findable_in_rawtext": {
+   "bert": "20/21",
+   "granite": "16/17",
+   "natcomm": "6/7"
+  },
+  "skill_outline_match": {
+   "bert": "21/21",
+   "granite": "17/17",
+   "natcomm": "7/7"
+  },
+  "crosspage_stitched_paragraphs": {
+   "raw": 0,
+   "skill": {
+    "bert": 7,
+    "granite": 0,
+    "natcomm": 8
+   }
+  }
+ },
+ "agent_ab": {
+  "bert": {
+   "baseline": {
+    "facts": "10/11",
+    "sections": "10/21",
+    "in_order": "5/21",
+    "anchors": "self-reported",
+    "duration_s": 585,
+    "tools": 22
+   },
+   "skill": {
+    "facts": "8/11",
+    "sections": "21/21",
+    "in_order": "21/21",
+    "anchors": "21/21",
+    "duration_s": 471,
+    "tools": 17
+   }
+  },
+  "granite": {
+   "baseline": {
+    "facts": "8/8",
+    "sections": "11/17",
+    "in_order": "9/17",
+    "anchors": "self-reported",
+    "duration_s": 574,
+    "tools": 21
+   },
+   "skill": {
+    "facts": "7/8",
+    "sections": "17/17",
+    "in_order": "17/17",
+    "anchors": "27/27",
+    "duration_s": 568,
+    "tools": 19
+   }
+  },
+  "natcomm": {
+   "baseline": {
+    "facts": "9/9",
+    "sections": "5/7",
+    "in_order": "5/7",
+    "anchors": "self-reported",
+    "duration_s": 530,
+    "tools": 27
+   },
+   "skill": {
+    "facts": "8/9",
+    "sections": "7/7",
+    "in_order": "7/7",
+    "anchors": "19/19",
+    "duration_s": 700,
+    "tools": 26
+   }
+  }
+ },
+ "agent_ab_summary": {
+  "facts_covered_mean": {
+   "baseline": 0.9696969696969697,
+   "skill": 0.8303872053872053
+  },
+  "section_match_mean": {
+   "baseline": 0.6125116713352008,
+   "skill": 1.0
+  },
+  "section_in_order_mean": {
+   "baseline": 0.4939309056956116,
+   "skill": 1.0
+  },
+  "anchor_validity": {
+   "skill": "67/67 claims re-verified verbatim by independent script",
+   "baseline": "n/a (custom formats; agents self-reported quote checks)"
+  }
+ }
+}

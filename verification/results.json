@@ -1,0 +1,23 @@
+{
+ "passed": 17,
+ "total": 17,
+ "checks": {
+  "A1_scan_detected_and_placeholder": true,
+  "A2_encrypted_refused_honestly": true,
+  "A3_twocol_stitched": true,
+  "A4_image_exhibit_anchored_not_guessed": true,
+  "A5_long_chunked_with_priority": true,
+  "A6_nonchinese_quote_verbatim": true,
+  "V1_valid_claim_verified": true,
+  "V2_invented_number_rejected": true,
+  "V3_wrong_anchor_corrected": true,
+  "V4_duplicate_rejected": true,
+  "V5_acknowledged_stays_unverified": true,
+  "V6_knowledge_dedup": true,
+  "V7_section_mismatch_rejected": true,
+  "V8_partial_status_honest": true,
+  "V9_verifier_catches_partial": true,
+  "R1_deterministic_ingest": true,
+  "P1_package_limits": true
+ }
+}

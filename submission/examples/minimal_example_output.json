@@ -1,0 +1,327 @@
+{
+ "example_only": true,
+ "note": "minimal_example_input.md 的示意输出（EXAMPLE），不是任何正式案例的结果",
+ "case_id": "unknown",
+ "status": "success",
+ "status_reason": "all six card fields covered by anchored claims",
+ "paper": {
+  "title": "TinyNet: A Small Network for Testing",
+  "title_anchor": {
+   "seg_id": "TITLE001",
+   "sec_id": "S0",
+   "page": null,
+   "bbox": 1,
+   "quote": "TinyNet: A Small Network for Testing",
+   "match_form": "exact"
+  },
+  "language": "en"
+ },
+ "sections": [
+  {
+   "sec_id": "S0",
+   "title": "Front Matter (title/abstract)",
+   "level": 0,
+   "page_span": null,
+   "purpose": null,
+   "purpose_anchor": null,
+   "purpose_status": "not_recorded",
+   "heading_anchor": null,
+   "key_claim_ids": []
+  },
+  {
+   "sec_id": "S1",
+   "title": "Abstract",
+   "level": 1,
+   "page_span": null,
+   "purpose": null,
+   "purpose_anchor": null,
+   "purpose_status": "not_recorded",
+   "heading_anchor": {
+    "seg_id": "H002",
+    "page": null,
+    "bbox": null,
+    "quote": "Abstract"
+   },
+   "key_claim_ids": []
+  },
+  {
+   "sec_id": "S2",
+   "title": "1 Introduction",
+   "level": 1,
+   "page_span": null,
+   "purpose": "交代基线约 88.0% 的现状并提出研究问题",
+   "purpose_anchor": {
+    "seg_id": "P005",
+    "sec_id": "S2",
+    "page": null,
+    "bbox": 9,
+    "quote": "Existing baselines plateau near 88.0% on the Toy dataset",
+    "match_form": "exact"
+   },
+   "purpose_status": "verified",
+   "heading_anchor": {
+    "seg_id": "H004",
+    "page": null,
+    "bbox": null,
+    "quote": "1 Introduction"
+   },
+   "key_claim_ids": [
+    "N001"
+   ]
+  },
+  {
+   "sec_id": "S3",
+   "title": "2 Methods",
+   "level": 1,
+   "page_span": null,
+   "purpose": null,
+   "purpose_anchor": null,
+   "purpose_status": "not_recorded",
+   "heading_anchor": {
+    "seg_id": "H006",
+    "page": null,
+    "bbox": null,
+    "quote": "2 Methods"
+   },
+   "key_claim_ids": [
+    "N002",
+    "N003"
+   ]
+  },
+  {
+   "sec_id": "S4",
+   "title": "3 Results",
+   "level": 1,
+   "page_span": null,
+   "purpose": null,
+   "purpose_anchor": null,
+   "purpose_status": "not_recorded",
+   "heading_anchor": {
+    "seg_id": "H008",
+    "page": null,
+    "bbox": null,
+    "quote": "3 Results"
+   },
+   "key_claim_ids": [
+    "N004"
+   ]
+  },
+  {
+   "sec_id": "S5",
+   "title": "4 Conclusion",
+   "level": 1,
+   "page_span": null,
+   "purpose": null,
+   "purpose_anchor": null,
+   "purpose_status": "not_recorded",
+   "heading_anchor": {
+    "seg_id": "H010",
+    "page": null,
+    "bbox": null,
+    "quote": "4 Conclusion"
+   },
+   "key_claim_ids": [
+    "N005",
+    "N006"
+   ]
+  }
+ ],
+ "card": {
+  "research_question": [
+   "N001"
+  ],
+  "data": [
+   "N002"
+  ],
+  "methods": [
+   "N003"
+  ],
+  "results": [
+   "N004"
+  ],
+  "conclusions": [
+   "N005"
+  ],
+  "limitations": [
+   "N006"
+  ]
+ },
+ "claims": {
+  "N001": {
+   "field": "research_question",
+   "text": "研究问题：双层设计能否在不加数据的情况下超过 Toy 数据集上约 88.0% 的基线",
+   "anchor": {
+    "seg_id": "P005",
+    "sec_id": "S2",
+    "page": null,
+    "bbox": 9,
+    "quote": "We ask whether a two-layer design can exceed them without extra data",
+    "match_form": "exact"
+   },
+   "sec_id": "S2",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  },
+  "N002": {
+   "field": "data",
+   "text": "数据：Toy 数据集，500 样本、10 类",
+   "anchor": {
+    "seg_id": "P007",
+    "sec_id": "S3",
+    "page": null,
+    "bbox": 13,
+    "quote": "the Toy dataset (500 samples, 10 classes)",
+    "match_form": "exact"
+   },
+   "sec_id": "S3",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  },
+  "N003": {
+   "field": "methods",
+   "text": "方法条件：SGD，学习率 0.001，batch size 32，训练 10 epochs",
+   "anchor": {
+    "seg_id": "P007",
+    "sec_id": "S3",
+    "page": null,
+    "bbox": 13,
+    "quote": "stochastic gradient descent, learning rate 0.001, batch size 32, for 10 epochs",
+    "match_form": "exact"
+   },
+   "sec_id": "S3",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  },
+  "N004": {
+   "field": "results",
+   "text": "结果：TinyNet 达到 91.2% 准确率，超过 88.0% 基线",
+   "anchor": {
+    "seg_id": "P009",
+    "sec_id": "S4",
+    "page": null,
+    "bbox": 17,
+    "quote": "TinyNet reaches 91.2% accuracy versus the 88.0% baseline",
+    "match_form": "exact"
+   },
+   "sec_id": "S4",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  },
+  "N005": {
+   "field": "conclusions",
+   "text": "结论：双层设计在小数据集上有帮助",
+   "anchor": {
+    "seg_id": "P011",
+    "sec_id": "S5",
+    "page": null,
+    "bbox": 21,
+    "quote": "The two-layer design helps on small datasets",
+    "match_form": "exact"
+   },
+   "sec_id": "S5",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  },
+  "N006": {
+   "field": "limitations",
+   "text": "局限：仅在 Toy 数据集上验证，未必迁移到其他数据集",
+   "anchor": {
+    "seg_id": "P011",
+    "sec_id": "S5",
+    "page": null,
+    "bbox": 21,
+    "quote": "results are only demonstrated on the Toy dataset and may not transfer",
+    "match_form": "exact"
+   },
+   "sec_id": "S5",
+   "page": null,
+   "status": "verified",
+   "issues": []
+  }
+ },
+ "knowledge_entries": [
+  {
+   "ke_id": "K001",
+   "term": "TinyNet",
+   "definition": "本文提出的双层演示网络",
+   "claim_id": null,
+   "variants": [],
+   "anchor": {
+    "seg_id": "P003",
+    "sec_id": "S1",
+    "page": null,
+    "bbox": 5,
+    "quote": "TinyNet is a two-layer network for demonstrating note-taking",
+    "match_form": "exact"
+   },
+   "status": "verified",
+   "issues": []
+  }
+ ],
+ "figures": [],
+ "coverage": {
+  "six_fields": {
+   "research_question": {
+    "claims": 1,
+    "verified": 1
+   },
+   "data": {
+    "claims": 1,
+    "verified": 1
+   },
+   "methods": {
+    "claims": 1,
+    "verified": 1
+   },
+   "results": {
+    "claims": 1,
+    "verified": 1
+   },
+   "conclusions": {
+    "claims": 1,
+    "verified": 1
+   },
+   "limitations": {
+    "claims": 1,
+    "verified": 1
+   }
+  },
+  "fields_with_verified_claim": 6,
+  "fields_total": 6,
+  "claims_total": 6,
+  "claims_verified": 6,
+  "sections_with_purpose": 1,
+  "knowledge_entries": 1
+ },
+ "verification_summary": {
+  "claims_total": 6,
+  "claims_verified": 6,
+  "anchor_check": "every accepted claim re-verified against segments.json (quote_match + atom support)",
+  "outline_audit": "sections.py audit recomputes the split from segments; disagreements recorded in outline.json",
+  "rejected_claims": []
+ },
+ "anomalies_and_issues": [],
+ "uncertainty": [],
+ "manual_review_checklist": [],
+ "limitations": [],
+ "change_records": [
+  {
+   "step": "commit",
+   "claims": 6,
+   "sections_with_purpose": 1
+  }
+ ],
+ "source_info": {
+  "source_file": "minimal_example_input.md",
+  "source_sha256": "c22d952086f2aeca4154af346e518b6594630eb6f455ca7df2d6ca1b3662d2e9",
+  "backend": "text_md",
+  "page_count": 0,
+  "segment_count": 11,
+  "language": "en"
+ }
+}

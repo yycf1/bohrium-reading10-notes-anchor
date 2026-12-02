@@ -1,0 +1,11 @@
+[
+  {"type": "paper_title", "text": "TinyNet: A Small Network for Testing", "seg_id": "TITLE001", "quote": "TinyNet: A Small Network for Testing"},
+  {"field": "research_question", "text": "研究问题：双层设计能否在不加数据的情况下超过 Toy 数据集上约 88.0% 的基线", "seg_id": "P005", "quote": "We ask whether a two-layer design can exceed them without extra data"},
+  {"field": "data", "text": "数据：Toy 数据集，500 样本、10 类", "seg_id": "P007", "quote": "the Toy dataset (500 samples, 10 classes)"},
+  {"field": "methods", "text": "方法条件：SGD，学习率 0.001，batch size 32，训练 10 epochs", "seg_id": "P007", "quote": "stochastic gradient descent, learning rate 0.001, batch size 32, for 10 epochs"},
+  {"field": "results", "text": "结果：TinyNet 达到 91.2% 准确率，超过 88.0% 基线", "seg_id": "P009", "quote": "TinyNet reaches 91.2% accuracy versus the 88.0% baseline"},
+  {"field": "conclusions", "text": "结论：双层设计在小数据集上有帮助", "seg_id": "P011", "quote": "The two-layer design helps on small datasets"},
+  {"field": "limitations", "text": "局限：仅在 Toy 数据集上验证，未必迁移到其他数据集", "seg_id": "P011", "quote": "results are only demonstrated on the Toy dataset and may not transfer"},
+  {"type": "section_purpose", "sec_id": "S2", "text": "交代基线约 88.0% 的现状并提出研究问题", "seg_id": "P005", "quote": "Existing baselines plateau near 88.0% on the Toy dataset"},
+  {"type": "knowledge", "term": "TinyNet", "text": "本文提出的双层演示网络", "seg_id": "P003", "quote": "TinyNet is a two-layer network for demonstrating note-taking"}
+]
